@@ -1,4 +1,11 @@
-<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="A course for carol singers who can hold a tune and want to sing alto, tenor or bass from a hymnal."><style>:root{color-scheme:light}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body><title>Hold Your Line</title>
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%0A%20%20%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%237c2619%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M5%2019V50c10-1.6%2019-.6%2027%204.4%208-5%2017-6%2027-4.4V19z%22%20fill%3D%22%23d6c19a%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M32%2018.5c-7-4.6-15.5-5.6-25-3.6V47c9.5-2%2018-1%2025%203.8z%22%20fill%3D%22%23f7efdc%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M32%2018.5c7-4.6%2015.5-5.6%2025-3.6V47c-9.5-2-18-1-25%203.8z%22%20fill%3D%22%23efe4cb%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M32%2018.5V50.8%22%20stroke%3D%22%23bfa77c%22%20stroke-width%3D%221%22%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%239c8660%22%20stroke-width%3D%221.1%22%20stroke-linecap%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M11%2023.5c6.5-1.2%2012.5-.6%2017.5%202%22%2F%3E%3Cpath%20d%3D%22M11%2028.5c6.5-1.2%2012.5-.6%2017.5%202%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M11%2033.5c6.5-1.2%2012.5-.6%2017.5%202%22%2F%3E%3Cpath%20d%3D%22M11%2038.5c6.5-1.2%2012.5-.6%2017.5%202%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M53%2023.5c-6.5-1.2-12.5-.6-17.5%202%22%2F%3E%3Cpath%20d%3D%22M53%2028.5c-6.5-1.2-12.5-.6-17.5%202%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M53%2033.5c-6.5-1.2-12.5-.6-17.5%202%22%2F%3E%3Cpath%20d%3D%22M53%2038.5c-6.5-1.2-12.5-.6-17.5%202%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cg%20fill%3D%22%232b2119%22%3E%0A%20%20%20%20%3Cellipse%20cx%3D%2215.5%22%20cy%3D%2235.6%22%20rx%3D%223.2%22%20ry%3D%222.4%22%20transform%3D%22rotate(-22%2015.5%2035.6)%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M18.1%2035.2V24.5%22%20stroke%3D%22%232b2119%22%20stroke-width%3D%221.2%22%2F%3E%0A%20%20%20%20%3Cellipse%20cx%3D%2223.5%22%20cy%3D%2231.4%22%20rx%3D%223.2%22%20ry%3D%222.4%22%20transform%3D%22rotate(-22%2023.5%2031.4)%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M26.1%2031V20.3%22%20stroke%3D%22%232b2119%22%20stroke-width%3D%221.2%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cellipse%20cx%3D%2244%22%20cy%3D%2228.4%22%20rx%3D%224%22%20ry%3D%222.8%22%20transform%3D%22rotate(-18%2044%2028.4)%22%20fill%3D%22none%22%20stroke%3D%22%23b3341f%22%20stroke-width%3D%222.2%22%2F%3E%0A%3C%2Fsvg%3E%0A"><meta name="description" content="A carol book in four parts: the music for each song, to hear and to sing from, with practice tools and a short course for singing alto, tenor or bass."><style>:root{color-scheme:light}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body><title>The Open Choirbook</title>
+<!-- day or night as chosen, before anything is drawn; the main script only runs once the music has loaded -->
+<script>
+  try {
+    const t = JSON.parse(localStorage.getItem("hyl:theme"));
+    if (t) document.documentElement.dataset.theme = t;
+  } catch (e) {}
+</script>
 <meta name="claude:viewport-fit-sides" content="cover" />
 <link
   rel="stylesheet"
@@ -823,7 +830,6 @@
     cursor: default;
   }
   .btn:focus-visible,
-  .chip:focus-visible,
   a:focus-visible,
   select:focus-visible,
   input:focus-visible,
@@ -1560,9 +1566,6 @@
     color: var(--rubric);
     font-size: 1rem;
   }
-  .field #presettip {
-    font-style: italic;
-  }
   .transport {
     display: flex;
     flex-wrap: wrap;
@@ -1575,64 +1578,6 @@
   .transport .btn.primary {
     min-width: 6.5rem;
   }
-  .result {
-    font-weight: 600;
-    min-height: 0;
-  }
-  .result:empty {
-    display: none;
-  }
-  .mix {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-  }
-  .mix button {
-    font: 500 0.98rem/1 var(--body);
-    font-variant-caps: all-small-caps;
-    letter-spacing: 0.05em;
-    padding: 6px 10px 7px;
-    border-radius: 99px;
-    border: 1.5px solid var(--c);
-    background: var(--c);
-    color: var(--page);
-    cursor: pointer;
-    min-width: 6rem;
-  }
-  .mix button[data-l="soft"] {
-    background: color-mix(in srgb, var(--c) 22%, var(--page));
-    color: var(--ink);
-  }
-  .mix button[data-l="off"] {
-    background: none;
-    color: var(--muted);
-    border-style: dashed;
-  }
-  .phr {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-  }
-  .phr button {
-    font: italic 1rem/1.2 var(--body);
-    padding: 6px 10px;
-    border: 1px solid var(--rule);
-    background: var(--paper);
-    color: var(--ink);
-    cursor: pointer;
-    max-width: 100%;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
-  .phr button:hover {
-    border-color: var(--ink-2);
-  }
-  .phr button.cur {
-    background: var(--ink);
-    color: var(--page);
-    border-color: var(--ink);
-  }
   .roll {
     width: 100%;
     height: 200px;
@@ -1642,29 +1587,62 @@
   }
   /* the song, set as a hymnal page */
   .sheet {
-    background: var(--page);
-    border: 1px solid var(--rule);
-    padding: 22px 14px 18px;
-    box-shadow: 0 18px 40px -30px var(--shadow);
     display: flex;
     flex-direction: column;
     gap: 14px;
   }
+  /* a song's title block, centred as the book's own is: its number between two short rules, the title,
+     and under it, as a hymnal prints it, the tune's name, the key and the time */
   .sheethead {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 14px;
-    align-items: start;
-    padding: 0 8px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 0 8px 16px;
+    text-align: center;
     border-bottom: 3px double var(--rule);
   }
   .sheethead .no {
-    font: 2.6rem/0.9 var(--display);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font: 500 1.3rem/1 var(--body);
     color: var(--rubric);
     font-variant-numeric: lining-nums;
+    letter-spacing: 0.04em;
   }
-  .sheethead h2 {
-    font-size: 1.9rem;
+  .sheethead .no::before,
+  .sheethead .no::after {
+    content: "";
+    width: 28px;
+    border-top: 1px solid currentColor;
+    opacity: 0.5;
+  }
+  .sheethead h1 {
+    font-size: clamp(2rem, 5.4vw, 2.7rem);
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+  .sheethead .tuneline {
+    margin-top: 4px;
+    font-size: 1.02rem;
+    font-variant-caps: all-small-caps;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+  }
+  .sheethead .tuneline .acc {
+    font-family: "Noto Music", var(--body);
+    font-variant-caps: normal;
+    font-size: 1.15em;
+    line-height: 0;
+    margin-left: 0.05em;
+  }
+  .sheethead .tuneline .tune {
+    color: var(--ink-2);
+  }
+  .sheethead .tuneline .dot {
+    margin: 0 0.5em;
+    color: var(--rubric);
   }
   .attrib {
     font-size: 0.92rem;
@@ -1676,6 +1654,675 @@
     font-size: 0.92rem;
     color: var(--muted);
     padding: 0 8px;
+  }
+
+  /* ---------- the carol book ---------- */
+  /* outside the course the running head keeps only the book's title and day or night */
+  [data-mode="book"] .runhead .tools > :not(.daynight),
+  [data-mode="book"] .brand,
+  [data-mode="book"] .here,
+  [data-mode="book"] .colophon {
+    display: none;
+  }
+  [data-mode="book"] .top {
+    position: absolute;
+    top: 28px;
+    right: 34px;
+    background: none;
+    backdrop-filter: none;
+    border: 0;
+  }
+  [data-mode="book"] .runhead {
+    display: block;
+    min-height: 0;
+    padding: 0;
+  }
+  /* the book's title block: who it is, the title, and a fine double rule */
+  .bookhead {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding-top: 14px;
+  }
+  .bookhead .overline {
+    font-variant-caps: all-small-caps;
+    letter-spacing: 0.16em;
+    color: var(--muted);
+    font-size: 1.05rem;
+  }
+  .bookhead .overline::before,
+  .bookhead .overline::after {
+    content: "·";
+    margin: 0 0.6em;
+    color: var(--rubric);
+  }
+  .bookmark {
+    width: 58px;
+    height: auto;
+    margin-bottom: 2px;
+  }
+  .bookmark .edge {
+    fill: var(--rule);
+  }
+  .bookmark .leaf {
+    fill: var(--paper);
+    stroke: var(--rule);
+    stroke-width: 0.8;
+  }
+  .bookmark .spine {
+    stroke: var(--rule);
+    stroke-width: 1;
+  }
+  .bookmark .lines {
+    fill: none;
+    stroke: var(--muted);
+    stroke-width: 1;
+    stroke-linecap: round;
+    opacity: 0.7;
+  }
+  .bookmark .ink {
+    fill: var(--ink);
+    stroke: var(--ink);
+    stroke-width: 1.2;
+  }
+  .bookmark .ink ellipse {
+    stroke: none;
+  }
+  .bookmark .held {
+    fill: none;
+    stroke: var(--rubric);
+    stroke-width: 2.2;
+  }
+  .bookhead .subtitle {
+    margin-top: -4px;
+    font: italic 1.35rem/1.2 var(--display);
+    color: var(--rubric);
+  }
+  .booktitle {
+    text-align: center;
+    font-size: clamp(2.4rem, 7vw, 3.4rem);
+  }
+  /* a stave as a divider: five fine lines that fade at both ends, with notes on them */
+  .stave {
+    display: block;
+    margin: 6px auto;
+    width: min(100%, 420px);
+    height: auto;
+    color: var(--ink-2);
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 18%, #000 82%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 18%, #000 82%, transparent);
+  }
+  .stave .lines {
+    stroke: currentColor;
+    stroke-width: 0.8;
+    opacity: 0.45;
+  }
+  .stave .held,
+  .motif.stave .held {
+    color: var(--rubric);
+  }
+  .motif.stave {
+    width: min(100%, 440px);
+    margin: 10px auto 4px;
+  }
+  .songfoot .stave {
+    margin: 4px auto 10px;
+    width: min(100%, 380px);
+  }
+  .songlist {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    columns: 2 300px;
+    column-gap: 44px;
+    border-top: 1px solid var(--rule);
+  }
+  .songlist li {
+    break-inside: avoid;
+  }
+  .songlist a {
+    display: flex;
+    gap: 14px;
+    align-items: baseline;
+    min-height: 44px;
+    box-sizing: border-box;
+    padding: 11px 4px;
+    border-bottom: 1px solid color-mix(in srgb, var(--rule) 70%, transparent);
+    text-decoration: none;
+  }
+  .songlist .no {
+    flex: 0 0 1.7rem;
+    text-align: right;
+    font: 1.1rem/1 var(--display);
+    color: var(--rubric);
+    font-variant-numeric: lining-nums;
+  }
+  .songlist .t {
+    font: 1.4rem/1.2 var(--display);
+  }
+  .songlist a:hover .t {
+    color: var(--rubric);
+  }
+  .more > summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+    margin: 0 auto;
+    min-height: 44px;
+    box-sizing: border-box;
+    padding: 8px 20px;
+    border: 1px solid var(--rule);
+    border-radius: 99px;
+    background: var(--page);
+    color: var(--ink-2);
+    cursor: pointer;
+  }
+  .more > summary::-webkit-details-marker {
+    display: none;
+  }
+  .more > summary:hover {
+    color: var(--ink);
+    border-color: var(--muted);
+  }
+  .more > summary svg {
+    width: 12px;
+    height: 12px;
+    transition: transform 0.2s;
+  }
+  .more[open] > summary svg {
+    transform: rotate(180deg);
+  }
+  .more h2.sect {
+    margin: 30px 0 8px;
+  }
+  /* two notes side by side, one above the other when they can't both fit */
+  .about {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px 36px;
+    margin-top: 2px;
+  }
+  .about > div {
+    flex: 1 1 280px;
+  }
+  .bookend {
+    margin: 14px auto 0;
+    max-width: 60ch;
+    text-align: center;
+    font-size: 0.95rem;
+    font-style: italic;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+  .bookend .fleuron {
+    display: block;
+    margin-bottom: 8px;
+    font-style: normal;
+  }
+  .bookend b {
+    font: 1.05rem var(--display-sc);
+    font-style: normal;
+    letter-spacing: 0.03em;
+    color: var(--ink-2);
+  }
+  /* each note's heading in the book's display capitals, with a rule running on to the column's edge */
+  .about h2 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font: 1.2rem/1.2 var(--display-sc);
+    letter-spacing: 0.03em;
+    color: var(--rubric);
+    margin-bottom: 8px;
+  }
+  .about h2::after {
+    content: "";
+    flex: 1;
+    border-top: 1px solid var(--rule);
+  }
+  .about p {
+    font-size: 1rem;
+    color: var(--ink-2);
+  }
+  .about a {
+    color: var(--rubric);
+  }
+
+  /* a song's page: the music, and beside it, when asked for, the practice panel */
+  .songfoot {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin: 4px 8px 0;
+    padding-top: 12px;
+    border-top: 1px solid var(--rule);
+    font-size: 1rem;
+    color: var(--muted);
+  }
+  .songfoot:has(> .stave) {
+    border-top: 0;
+    padding-top: 0;
+  }
+  .songfoot p {
+    width: 100%;
+    max-width: 62ch;
+    margin: 0 auto;
+    line-height: 1.5;
+  }
+  .songfoot #attrib {
+    font-style: italic;
+  }
+  .songfoot #songnote {
+    color: var(--ink-2);
+  }
+  .songfoot p:empty {
+    display: none;
+  }
+  [data-song] .top {
+    display: none;
+  }
+  .sheettop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 0 8px;
+    margin-bottom: -4px;
+  }
+  .backlink {
+    color: var(--rubric);
+    text-decoration: none;
+  }
+  /* the song is set straight on the book's page */
+  .sheet {
+    min-width: 0;
+  }
+  .listen {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 10px;
+    align-items: center;
+    padding: 0 8px;
+  }
+  .listen .gap {
+    flex: 1 1 0;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 40px;
+    padding: 0 14px;
+    border: 1px solid var(--rule);
+    border-radius: 99px;
+    background: transparent;
+    color: var(--ink-2);
+    font: 500 1.05rem/1 var(--body);
+    cursor: pointer;
+  }
+  .pill:hover {
+    color: var(--ink);
+    border-color: var(--muted);
+  }
+  .pill.on {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--page);
+  }
+  .pill svg {
+    width: 13px;
+    height: 13px;
+  }
+  .pill:focus-visible {
+    outline: 2px solid var(--rubric);
+    outline-offset: 2px;
+  }
+  .sheet .roll {
+    height: 170px;
+    cursor: grab;
+    touch-action: pan-y; /* a sideways drag looks along the roll; up and down still scrolls the page */
+  }
+  .sheet .roll.dragging {
+    cursor: grabbing;
+  }
+  .sheet .roll:focus-visible {
+    outline: 2px solid var(--rubric);
+    outline-offset: 2px;
+  }
+  .pill:disabled {
+    opacity: 0.45;
+    cursor: default;
+  }
+  /* tempo: slower, the beats a minute (tap for the song's own), faster */
+  .tempo {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    border: 1px solid var(--rule);
+    border-radius: 99px;
+  }
+  .tempo button {
+    min-width: 34px;
+    height: 38px;
+    padding: 0 8px;
+    border: 0;
+    background: none;
+    color: var(--ink-2);
+    font: 500 1.15rem/1 var(--body);
+    cursor: pointer;
+  }
+  .tempo button:hover {
+    color: var(--ink);
+  }
+  .tempo .bpm {
+    min-width: 0;
+    padding: 0 2px;
+    font-size: 1.02rem;
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+  .tempo .bpm::before {
+    content: "♩ = ";
+    font-family: "Noto Music", var(--body);
+    color: var(--muted);
+  }
+  .tempo .bpm.changed {
+    color: var(--rubric);
+  }
+  .tempo button:focus-visible,
+  .vbtn:focus-visible {
+    outline: 2px solid var(--rubric);
+    outline-offset: 2px;
+  }
+  /* a button per voice, read at a glance: loud is a filled pill with three bars lit, quiet an
+     outlined pill with one, off no pill at all, no bars and the name struck through */
+  .voices {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .vbtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 40px;
+    padding: 0 12px;
+    border: 1px solid transparent;
+    border-radius: 99px;
+    background: none;
+    color: var(--ink);
+    font: 500 1.02rem/1 var(--body);
+    font-variant-caps: all-small-caps;
+    letter-spacing: 0.06em;
+    cursor: pointer;
+    transition:
+      background-color 0.15s,
+      border-color 0.15s,
+      color 0.15s;
+  }
+  .vbtn svg {
+    width: 13px;
+    height: 12px;
+    fill: currentColor;
+    flex: none;
+  }
+  .vbtn svg rect {
+    transition: opacity 0.15s;
+  }
+  .vbtn[data-l="loud"] {
+    background: color-mix(in srgb, var(--ink) 9%, transparent);
+    border-color: color-mix(in srgb, var(--ink) 42%, transparent);
+  }
+  .vbtn[data-l="quiet"] {
+    border-color: var(--rule);
+    color: var(--ink-2);
+  }
+  .vbtn[data-l="quiet"] .b2,
+  .vbtn[data-l="quiet"] .b3,
+  .vbtn[data-l="off"] rect {
+    opacity: 0.22;
+  }
+  .vbtn[data-l="off"] {
+    color: var(--muted);
+  }
+  .vbtn[data-l="off"] span {
+    text-decoration: line-through;
+    text-decoration-thickness: 1px;
+  }
+  .vbtn:hover {
+    border-color: var(--muted);
+  }
+  /* on a phone: Play, tempo and Mic on one row, the four voices across the next */
+  @media (max-width: 600px) {
+    .voices {
+      order: 5;
+      flex: 1 1 100%;
+      flex-wrap: nowrap;
+      justify-content: space-between;
+      gap: 0;
+    }
+    .vbtn {
+      min-height: 36px;
+      padding: 0 8px;
+      gap: 4px;
+      letter-spacing: 0.03em;
+    }
+  }
+  @media (max-width: 360px) {
+    .vbtn {
+      padding: 0 6px;
+      letter-spacing: 0;
+    }
+    .vbtn svg {
+      display: none;
+    }
+  }
+
+  /* while a song plays with its Play button scrolled away, a Stop floats at the foot of the screen */
+  .floatstop {
+    position: fixed;
+    z-index: 30;
+    left: 50%;
+    bottom: 18px;
+    transform: translate(-50%, 12px);
+    opacity: 0;
+    pointer-events: none;
+    background: var(--page) !important;
+    box-shadow: 0 4px 18px var(--shadow);
+    transition:
+      opacity 0.2s,
+      transform 0.2s;
+  }
+  .floatstop.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+    pointer-events: auto;
+  }
+  /* the ? on a song's page: the page dims, each control gets a number, and a card says what each does */
+  /* the way into the ? overlay: a rubric pill, the one coloured control on the page */
+  .helpbtn {
+    gap: 7px !important;
+    min-height: 30px;
+    padding: 0 12px 0 4px !important;
+    border: 1px solid color-mix(in srgb, var(--rubric) 60%, transparent) !important;
+    background: color-mix(in srgb, var(--rubric) 9%, transparent) !important;
+    color: var(--rubric) !important;
+    letter-spacing: 0.05em !important;
+  }
+  .helpbtn i {
+    display: grid;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--rubric);
+    color: var(--page);
+    font: 600 0.9rem/1 var(--body);
+    font-style: normal;
+    font-variant-caps: normal;
+  }
+  .helpbtn:hover,
+  .helpbtn[aria-expanded="true"] {
+    border-color: var(--rubric) !important;
+    background: color-mix(in srgb, var(--rubric) 16%, transparent) !important;
+  }
+  @media (max-width: 360px) {
+    .helpbtn {
+      padding: 0 3px !important;
+    }
+    .helpbtn span {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+  }
+  .backlink {
+    white-space: nowrap;
+  }
+  .helpbtn:focus-visible {
+    outline: 2px solid var(--rubric);
+    outline-offset: 2px;
+  }
+  .coach {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 40;
+    cursor: pointer;
+  }
+  .coach svg {
+    display: block;
+  }
+  .coach .scrim {
+    fill: rgba(12, 8, 4, 0.62);
+  }
+  .coach .ring {
+    fill: none;
+    stroke: var(--rubric);
+    stroke-width: 1.5;
+  }
+  .coachno {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--rubric);
+    color: var(--page);
+    font: 600 0.85rem/1 var(--body);
+    font-variant-numeric: lining-nums;
+    box-shadow: 0 1px 3px var(--shadow);
+  }
+  .coachcard {
+    position: fixed;
+    z-index: 41;
+    left: 50%;
+    bottom: 16px;
+    transform: translateX(-50%);
+    width: min(460px, calc(100vw - 32px));
+    max-height: min(72vh, 600px);
+    overflow-y: auto;
+    padding: 18px 20px 16px;
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    background: var(--page);
+    color: var(--ink);
+    box-shadow: 0 8px 30px var(--shadow);
+  }
+  @media (max-width: 600px) {
+    .coachcard {
+      max-height: 50vh;
+      bottom: 12px;
+    }
+  }
+  .coachcard h2 {
+    margin: 0 0 10px;
+    font: 500 1.25rem/1.2 var(--display, var(--body));
+  }
+  .coachcard ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 9px;
+  }
+  .coachcard li {
+    display: grid;
+    grid-template-columns: 22px 1fr;
+    gap: 10px;
+    align-items: start;
+    line-height: 1.4;
+  }
+  .coachcard li .coachno {
+    position: static;
+    box-shadow: none;
+  }
+  .coachcard li b {
+    font-weight: 600;
+  }
+  .coachcard .done {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 12px;
+  }
+  .cueline {
+    margin: -6px 8px 0;
+    font-size: 0.95rem;
+    font-style: italic;
+    color: var(--muted);
+  }
+  /* the score: notes to tap, voices dimmed to match what you hear, and the marks you've set */
+  .sheet .score {
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .sheet .score .abcjs-note {
+    cursor: pointer;
+  }
+  .score .quiet {
+    opacity: 0.5;
+  }
+  .score .off {
+    opacity: 0.2;
+  }
+  .score .cue {
+    color: var(--rubric);
+    opacity: 1;
+  }
+  .score .now {
+    opacity: 1;
+  }
+  .rollbox {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 8px;
+  }
+  .rollbox[hidden] {
+    display: none;
+  }
+  .rollhead {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 14px;
+  }
+  .rollhead .lab {
+    font-variant-caps: all-small-caps;
+    letter-spacing: 0.1em;
+    color: var(--rubric);
+  }
+  .rollfoot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px 16px;
   }
 
   /* ---------- page turns ---------- */
@@ -1832,9 +2479,6 @@
     .toc .st {
       font-size: 0.9rem;
     }
-    .sheet {
-      padding-inline: 4px;
-    }
     .turns {
       grid-template-columns: 1fr 1fr;
     }
@@ -1964,6 +2608,9 @@
     t.innerHTML = html.trim();
     return t.content.firstElementChild;
   };
+  // songs kept out of the book and the course for now; delete an id here to bring it back
+  const HIDDEN = ["darkling-thrush"];
+  window.CAROLS = window.CAROLS.filter((c) => !HIDDEN.includes(c.id));
   const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
   const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
   const avg = (a) => (a.length ? a.reduce((x, y) => x + y, 0) / a.length : 0);
@@ -2372,6 +3019,7 @@
         ? "This window is not allowed to use the microphone. Drills switch to marking yourself."
         : "";
     $$(".micnote").forEach((n) => n.replaceWith(micNote()));
+    window.dispatchEvent(new Event("micchange")); // a song's page brings out its piano roll
   }
   function micNote() {
     if (mic.state === "on") {
@@ -3039,9 +3687,9 @@
     const prev = idx > 0 ? STEPS[idx - 1] : null,
       next = STEPS[idx + 1];
     return h(`<nav class="turns" aria-label="Page turns">
-      ${prev ? `<a class="back" href="#${prev[0]}"><span class="dir">← No. ${idx}</span><span class="t">${prev[1]}</span></a>` : `<a class="back" href="#home"><span class="dir">← Contents</span><span class="t">Title page</span></a>`}
+      ${prev ? `<a class="back" href="#${prev[0]}"><span class="dir">← No. ${idx}</span><span class="t">${prev[1]}</span></a>` : `<a class="back" href="#learn"><span class="dir">← Contents</span><span class="t">Title page</span></a>`}
       <span class="orn" aria-hidden="true">❦</span>
-      ${next ? `<a class="on" href="#${next[0]}"><span class="dir">No. ${idx + 2} →</span><span class="t">${next[1]}</span></a>` : `<a class="on" href="#home"><span class="dir">Back to the start →</span><span class="t">Title page</span></a>`}
+      ${next ? `<a class="on" href="#${next[0]}"><span class="dir">No. ${idx + 2} →</span><span class="t">${next[1]}</span></a>` : `<a class="on" href="#learn"><span class="dir">Back to the start →</span><span class="t">Title page</span></a>`}
     </nav>`);
   }
 
@@ -3973,8 +4621,16 @@
   function renderScore(
     el,
     c,
-    { from = 0, to = c.voices.S.length, perLine = 4, lyrics = true, helpers = null, part = null } = {},
+    { from = 0, to = c.voices.S.length, perLine = 4, lyrics = true, verses = false, helpers = null, part = null } = {},
   ) {
+    // every verse under the tune, as a hymnal prints them, each numbered at its first word
+    const numbered = (bars, k) => {
+      const out = bars.slice();
+      const b = out.findIndex((x) => x.split(" ").some((t) => t && t !== "*"));
+      if (b >= 0) out[b] = out[b].replace(/(^|\s)(?!\*)(\S+)/, `$1${k}.~$2`);
+      return out;
+    };
+    const all = lyrics && verses && c.verses?.length ? [c.lyrics, ...c.verses].map((vb, k) => numbered(vb, k + 1)) : [c.lyrics];
     const bars = (v, i, j) =>
       c.voices[v].slice(i, j).map((t, k) =>
         helpers && v === part
@@ -4002,7 +4658,7 @@
       const j = Math.min(to, i + perLine + (i === 0 && P.pickup ? 1 : 0));
       for (const v of vs) {
         abc += `[V:${v}] ${bars(v, i, j).join(" | ")} ${j >= c.voices.S.length ? "|]" : "|"}\n`;
-        if (v === "S" && lyrics) abc += "w: " + c.lyrics.slice(i, j).join(" ") + "\n";
+        if (v === "S" && lyrics) for (const vb of all) abc += "w: " + vb.slice(i, j).join(" ") + "\n";
         else if (lyrics && c.vlyrics && c.vlyrics[v])
           abc += "w: " + c.vlyrics[v].slice(i, j).join(" ") + "\n";
       }
@@ -4806,33 +5462,107 @@
     });
   }
 
-  /* ================= step 6: carol trainer ================= */
-  const PTIP = {
-    learn: "Your line loud, the others quiet. Start here with any new carol.",
-    along: "Every part, yours included. Sing with it until you stop leaning on it.",
-    alone:
-      "The other parts without yours. This is the real test, and on a carol you have never sung it is the best sight-reading practice there is.",
-    solo: "Your line on its own, for checking a tricky bit.",
-  };
-  const PRESETS = [
-    ["learn", "Learn it", "Your line loud, the others quiet"],
-    ["along", "Sing along", "Every part, yours included"],
-    ["alone", "Hold it alone", "The other parts, without yours"],
-    ["solo", "Just my line", "Your line on its own"],
-  ];
-  function carolsView(view) {
+  /* ================= ornaments ================= */
+  // three crotchets climbing, a bar line, and a note held across the bar: holding your line
+  const MOTIF = `<svg class="motif stave" viewBox="-90 0 440 52" aria-hidden="true">
+    <path class="lines" d="M-90 10H350M-90 18H350M-90 26H350M-90 34H350M-90 42H350" />
+    <g fill="currentColor">
+      <ellipse cx="26" cy="38" rx="5.4" ry="3.9" transform="rotate(-22 26 38)" />
+      <path d="M30.8 37.5V12" stroke="currentColor" stroke-width="1.1" />
+      <ellipse cx="62" cy="34" rx="5.4" ry="3.9" transform="rotate(-22 62 34)" />
+      <path d="M66.8 33.5V8" stroke="currentColor" stroke-width="1.1" />
+      <ellipse cx="98" cy="30" rx="5.4" ry="3.9" transform="rotate(-22 98 30)" />
+      <path d="M102.8 29.5V4" stroke="currentColor" stroke-width="1.1" />
+    </g>
+    <path d="M140 10V42" stroke="currentColor" stroke-width="1" opacity="0.7" />
+    <g class="held">
+      <ellipse cx="170" cy="30" rx="7" ry="4.6" transform="rotate(-18 170 30)" fill="none" stroke="currentColor" stroke-width="2.2" />
+      <ellipse cx="226" cy="30" rx="7" ry="4.6" transform="rotate(-18 226 30)" fill="none" stroke="currentColor" stroke-width="2.2" />
+      <path d="M176 37Q198 46 220 37" fill="none" stroke="currentColor" stroke-width="1.5" />
+    </g>
+  </svg>`;
+  // the book's mark: an open choirbook, two notes on the left page and one held in red on the right
+  const BOOKMARK = `<svg class="bookmark" viewBox="4 12 56 44" aria-hidden="true">
+    <path class="edge" d="M5 19V50c10-1.6 19-.6 27 4.4 8-5 17-6 27-4.4V19z"/>
+    <path class="leaf" d="M32 18.5c-7-4.6-15.5-5.6-25-3.6V47c9.5-2 18-1 25 3.8z"/>
+    <path class="leaf" d="M32 18.5c7-4.6 15.5-5.6 25-3.6V47c-9.5-2-18-1-25 3.8z"/>
+    <path class="spine" d="M32 18.5V50.8"/>
+    <g class="lines">${[23.5, 28.5, 33.5, 38.5].map((y) => `<path d="M11 ${y}c6.5-1.2 12.5-.6 17.5 2"/><path d="M53 ${y}c-6.5-1.2-12.5-.6-17.5 2"/>`).join("")}</g>
+    <g class="ink"><ellipse cx="15.5" cy="35.6" rx="3.2" ry="2.4" transform="rotate(-22 15.5 35.6)"/><path d="M18.3 35.2V24.5"/><ellipse cx="23.5" cy="31.4" rx="3.2" ry="2.4" transform="rotate(-22 23.5 31.4)"/><path d="M26.3 31V20.3"/></g>
+    <ellipse class="held" cx="44" cy="28.4" rx="4" ry="2.8" transform="rotate(-18 44 28.4)"/>
+  </svg>`;
+  // A song's opening notes on a little stave, its own divider above its credits: note heads and stems
+  // only, the last one in red. Pitches sit on the treble stave by letter name, spelt as the key spells them.
+  function incipit(c) {
+    const flat = /^(F|Bb|Eb|Ab|Db|Gb)$|^(D|G|C|F|Bb)m$/.test(c.key);
+    const letter = flat ? [0, 1, 1, 2, 2, 3, 4, 4, 5, 5, 6, 6] : [0, 0, 1, 1, 2, 3, 3, 4, 4, 5, 5, 6];
+    const step = (m) => (Math.floor(m / 12) - 1) * 7 + letter[m % 12]; // E4 = 30, the bottom line
+    const y = (st) => 42 - (st - 30) * 4;
+    const all = (c.notes.S || []).filter((n) => n[2] >= 0 && !n[5]);
+    // whole bars, until there are seven notes or more (never more than twelve)
+    const ns = [];
+    for (const n of all) {
+      if (ns.length >= 7 && n[0] !== ns[ns.length - 1][0]) break;
+      if (ns.length >= 12) break;
+      ns.push(n);
+    }
+    if (!ns.length) return "";
+    let x = 60,
+      out = "";
+    ns.forEach((n, k) => {
+      if (k && n[0] !== ns[k - 1][0]) {
+        out += `<path d="M${x - 4} 10V42" stroke="currentColor" stroke-width="1" opacity="0.7"/>`;
+        x += 14;
+      }
+      const st = step(n[2]),
+        ny = y(st),
+        last = k === ns.length - 1,
+        open = n[4] >= 2;
+      for (let l = 28; l >= st; l -= 2) out += `<path d="M${x - 9} ${y(l)}h18" stroke="currentColor" stroke-width="0.9"/>`;
+      for (let l = 40; l <= st; l += 2) out += `<path d="M${x - 9} ${y(l)}h18" stroke="currentColor" stroke-width="0.9"/>`;
+      const head = open
+        ? `<ellipse cx="${x}" cy="${ny}" rx="5.6" ry="3.9" transform="rotate(-22 ${x} ${ny})" fill="none" stroke="currentColor" stroke-width="1.6"/>`
+        : `<ellipse cx="${x}" cy="${ny}" rx="5.4" ry="3.9" transform="rotate(-22 ${x} ${ny})"/>`;
+      const stem =
+        n[4] >= 4 ? "" : st < 34 ? `<path d="M${x + 4.8} ${ny - 0.5}V${ny - 26}" stroke="currentColor" stroke-width="1.1"/>` : `<path d="M${x - 4.8} ${ny + 0.5}V${ny + 26}" stroke="currentColor" stroke-width="1.1"/>`;
+      out += `<g${last ? ' class="held"' : ""} fill="currentColor">${head}${stem}</g>`;
+      x += 26;
+    });
+    const W = x + 34;
+    return `<svg class="stave" viewBox="0 -8 ${W} 68" width="${W}" aria-hidden="true"><path class="lines" d="${[10, 18, 26, 34, 42].map((l) => `M0 ${l}H${W}`).join("")}"/>${out}</svg>`;
+  }
+  // the line under a song's title: the tune's name where the credit gives one, the key, the time
+  function tuneLine(c) {
+    const m = /Music: ‘(.+?)’[,.( ]/.exec(c.credit || "");
+    const k = /^([A-G])(b|#)?(m?)$/.exec(c.key || "");
+    const acc = k && k[2] ? `<span class="acc">${k[2] === "b" ? "♭" : "♯"}</span>` : "";
+    const key = k ? `${k[1]}${acc} ${k[3] ? "minor" : "major"}` : "";
+    const time = /^\d+\/\d+$/.test(c.meter || "") ? c.meter : "";
+    const bits = [m ? `<span class="tune">${m[1]}</span>` : "", key, time].filter(Boolean);
+    return bits.length ? `<p class="tuneline">${bits.join('<span class="dot">·</span>')}</p>` : "";
+  }
+
+  /* ================= a song's page ================= */
+  // The music, with Play, a tempo and a button for each voice that cycles it loud, quiet and off.
+  // Tap a note to hear it and start from there; shift-tap a later one to loop the stretch between.
+  // With the mic on, a piano roll above the score draws your voice against the line you choose.
+  const LOUD = 1,
+    QUIET = 0.3;
+  // three bars of a level meter: all lit for loud, one for quiet, none for off
+  const LVL = `<svg viewBox="0 0 13 12" aria-hidden="true"><rect class="b1" x="0.5" y="7.5" width="3" height="4" rx="0.6"/><rect class="b2" x="5" y="4.5" width="3" height="7" rx="0.6"/><rect class="b3" x="9.5" y="1" width="3" height="10.5" rx="0.6"/></svg>`;
+  function songView(view, c) {
     view.innerHTML = "";
+    const P = prep(c),
+      vs = partsOf(c);
     const S = {
-      helpers: store.get("helpersT", "none"),
-      c: CAROLS.find((x) => x.id === store.get("carol", "silent-night")) || CAROLS[0],
-      mine: myPart() || "B", // your part
-      part: "B", // the line you sing in this song: yours, or the nearest one if the song has no such part
-      preset: store.get("preset", "learn"),
+      c,
+      part: singPart(c, myPart() || "S"), // the line the roll and the mic follow
       mix: {},
-      phrase: -1,
-      rate: store.get("rate", 0.85),
-      loop: false,
-      follow: false,
+      from: null, // [voice, note] to start from, set by tapping a note
+      to: null, // [voice, note] to loop back from, set by shift-tapping a later one
+      rate: 1,
+      roll: false,
+      follow: true, // the page scrolls to keep up with the music
       playing: false,
       clock: null,
       stats: null,
@@ -4843,250 +5573,195 @@
       perLine: 0,
       nowEls: [],
     };
-    S.part = singPart(S.c, S.mine);
-    view.append(
-      h(pageHead(6, "Carol trainer", `${CAROLS.length} songs`)),
-      h(`<section class="prose intro">
-    <p>${CAROLS.length} songs, nearly all in four parts: ${CAROLS.filter((c) => c.kind === "carol").length} carols and ${CAROLS.filter((c) => c.kind === "folk").length} folk tunes in standard hymnal harmonies, to keep you singing after December, plus ${CAROLS.filter((c) => c.kind === "round").length} rounds, where everyone sings the same tune at different times. Take one song at a time and climb the same four rungs each time: learn your line, sing along, then hold it with your own part switched off. Loop a phrase until it’s boring.</p></section>`),
-      micNote(),
-    );
-    const ui = h(`<div class="panel trainer">
-    <div class="fields">
-      <label class="field grow"><span class="lab">Song</span><select id="carolsel"></select></label>
-      <div class="field"><span class="lab">Your part</span><div class="seg" id="partseg" role="group" aria-label="Your part">${"SATB"
-        .split("")
-        .map((v) => `<button type="button" data-v="${v}">${PARTS[v].name}</button>`)
-        .join("")}</div></div>
-    </div>
-    <p class="small muted" id="rangeinfo"></p>
-    <div class="field"><span class="lab">Practice</span>
-      <div class="seg" id="presetseg" role="group" aria-label="Practice mode">${PRESETS.map((p) => `<button type="button" data-p="${p[0]}" title="${p[2]}">${p[1]}</button>`).join("")}</div>
-      <p class="small muted" id="presettip"></p>
-      <div class="mix" id="mix" role="group" aria-label="Voice levels"></div>
-    </div>
-    <div class="field"><span class="lab">Phrase</span><div class="phr" id="phr" role="group" aria-label="Phrase"></div></div>
-    <div class="transport">
-      <button class="btn primary" id="play" type="button">Play</button>
-      <button class="btn" id="mynote" type="button">Home chord + my note</button>
-      <label class="ctl">Speed <input type="range" id="rate" min="0.5" max="1.2" step="0.05"><span id="bpm" class="small muted"></span></label>
-      <label class="ctl"><input type="checkbox" id="loop"> Loop</label>
-    </div>
-    <p class="result" id="result" aria-live="polite"></p>
-    <canvas class="roll" id="roll"></canvas>
-    <p class="small muted">Blocks are your notes, with the words underneath. With the mic on, your voice draws a line through them.</p>
-    <div class="row spread">
-      <label class="ctl" id="selfmark"><input type="checkbox" id="canhold"> I can hold this part on my own</label>
-      <details class="how"><summary>Score options</summary><div class="row" style="margin-top:8px">
-        <label class="ctl"><input type="checkbox" id="follow"> Scroll the score as it plays</label>
-        <label class="ctl">Under my notes <select id="helpers"><option value="none">nothing</option><option value="nums">scale numbers</option><option value="letters">letter names</option></select></label>
-      </div></details>
-    </div>
-  </div>`);
+    for (const v of "SATB") S.mix[v] = vs.includes(v) ? LOUD : 0;
+    // a two-part song is the tune and one harmony, which anyone can sing at their own octave
+    const name = (v) =>
+      v === "S" && c.kind !== "round" ? "Melody" : vs.length === 2 ? "Harmony" : PARTS[v].name;
+    const no = BOOK.indexOf(c) + 1;
     const sheet = h(`<article class="sheet">
-      <header class="sheethead"><span class="no" id="songno"></span><div><h2 id="songtitle"></h2><p class="attrib" id="attrib"></p></div></header>
+      <div class="sheettop"><a class="backlink" href="#home">← All carols</a><div class="tools"></div></div>
+      <header class="sheethead"><span class="no">${no}</span><h1>${c.title}</h1>${tuneLine(c)}</header>
+      <div class="listen" role="toolbar" aria-label="Listen">
+        <button class="pill" id="play" type="button"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"/></svg><span>Play</span></button>
+        <div class="tempo" role="group" aria-label="Tempo"><button type="button" data-d="-1" aria-label="Slower">−</button><button type="button" class="bpm" id="bpm"></button><button type="button" data-d="1" aria-label="Faster">+</button></div>
+        <div class="voices" role="group" aria-label="Voices: each cycles loud, quiet and off">${[...vs]
+          .map((v) => `<button type="button" class="vbtn" data-v="${v}">${LVL}<span>${name(v)}</span></button>`)
+          .join("")}</div>
+        <span class="gap"></span>
+        <button class="pill" id="micbtn" type="button" aria-pressed="false"><svg viewBox="0 0 14 14" aria-hidden="true"><rect x="5" y="1.5" width="4" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3 7a4 4 0 0 0 8 0M7 11v2" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span>Mic</span></button>
+      </div>
+      <p class="cueline" id="cue" aria-live="polite"></p>
+      <div class="rollbox" id="rollbox" hidden>
+        <div class="rollhead">
+          <span class="lab">Sing against</span>
+          <div class="seg" id="partseg" role="group" aria-label="Your line">${[...vs]
+            .map((v) => `<button type="button" data-v="${v}">${name(v)}</button>`)
+            .join("")}</div>
+          <span class="small muted" id="result" aria-live="polite"></span>
+        </div>
+        <canvas class="roll" id="roll"></canvas>
+        <div class="rollfoot small muted"><i>Wear headphones, or the mic hears the piano instead of you.</i></div>
+      </div>
       <div class="score" id="score"></div>
-      <p class="credit" id="songnote"></p>
+      <button class="pill floatstop" id="floatstop" type="button" tabindex="-1"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 2.5h7v7h-7z" fill="currentColor"/></svg><span>Stop</span></button>
+      <footer class="songfoot">${incipit(c)}<p id="attrib"></p><p id="songnote"></p></footer>
     </article>`);
     const scoreEl = $("#score", sheet);
-    view.append(ui, sheet);
-    const sel = $("#carolsel", ui),
-      cv = $("#roll", ui),
+    view.append(sheet);
+    const helpBtn = h(
+      '<button class="helpbtn" type="button" title="What’s on this page" aria-expanded="false"><i aria-hidden="true">?</i><span>How it works</span></button>',
+    );
+    helpBtn.onclick = () => help(!$(".coach"));
+    $(".sheettop .tools", sheet).append(helpBtn, themeSwitch());
+    $(".rollfoot", sheet).append(micSettings());
+    const cv = $("#roll", sheet),
       g2 = cv.getContext("2d");
     const css = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
-    const bestKey = () => `best:${S.c.id}:${S.part}`;
-    const range = () => {
-      const P = prep(S.c),
-        b0 = S.phrase < 0 ? 0 : S.c.phrases[S.phrase],
-        b1 = S.phrase < 0 || S.phrase === S.c.phrases.length - 1 ? P.total : S.c.phrases[S.phrase + 1];
-      return [b0, b1];
-    };
+    const bestKey = () => `best:${c.id}:${S.part}`;
+    const range = () => [
+      S.from ? S.from[1].s : 0,
+      S.to ? S.to[1].s + S.to[1].d : P.total,
+    ];
 
-    function fillCarols() {
-      const opt = (c) => {
-        const p = singPart(c, S.mine),
-          b = store.get(`best:${c.id}:${p}`, {}),
-          ok = store.get(`ok:${c.id}:${p}`, false),
-          none = p !== S.mine ? ` · no ${PARTS[S.mine].name.toLowerCase()} part` : "";
-        const st = b.alone
-          ? ` · held alone ${b.alone}%`
-          : ok
-            ? " · can hold it"
-            : b.along
-              ? ` · sung along ${b.along}%`
-              : "";
-        return `<option value="${c.id}">${"●".repeat(c.level)}${"○".repeat(3 - c.level)} ${c.title}${none}${st}</option>`;
-      };
-      sel.innerHTML = [
-        ["carol", "Carols"],
-        ["folk", "Folk songs"],
-        ["round", "Rounds"],
-      ]
-        .map(([k, label]) => {
-          const list = CAROLS.filter((c) => (c.kind || "carol") === k).sort((a, b) => a.level - b.level);
-          return list.length ? `<optgroup label="${label}">${list.map(opt).join("")}</optgroup>` : "";
-        })
-        .join("");
-      sel.value = S.c.id;
-    }
+    /* --- the voices: each button cycles loud, quiet, off, and the score dims to match --- */
     function setMix() {
-      const lv = { learn: [1, 0.3], along: [1, 1], alone: [0, 1], solo: [1, 0] }[S.preset];
-      if (lv) for (const v of "SATB") S.mix[v] = v === S.part ? lv[0] : lv[1];
-      for (const v of "SATB") if (!partsOf(S.c).includes(v)) S.mix[v] = 0;
-      $("#mix", ui).innerHTML = partsOf(S.c)
-        .split("")
-        .map(
-          (v) =>
-            `<button type="button" data-v="${v}" data-l="${S.mix[v] === 1 ? "full" : S.mix[v] ? "soft" : "off"}" style="--c:var(--${v})">${PARTS[v].name}${v === S.part ? " (you)" : ""}: ${S.mix[v] === 1 ? "on" : S.mix[v] ? "quiet" : "off"}</button>`,
-        )
-        .join("");
-      $$("#mix button", ui).forEach(
-        (b) =>
-          (b.onclick = () => {
-            const v = b.dataset.v;
-            S.mix[v] = S.mix[v] === 1 ? 0.3 : S.mix[v] ? 0 : 1;
-            S.preset = "";
-            setMix();
-          }),
-      );
-      $$("#presetseg button", ui).forEach((b) => b.classList.toggle("cur", b.dataset.p === S.preset));
-      $("#presettip", ui).textContent =
-        PTIP[S.preset] || "Your own mix. Tap a voice to cycle it between on, quiet and off.";
-      if (S.gains) for (const v of "SATB") S.gains[v].gain.value = S.mix[v];
-    }
-    function fillPhrases() {
-      const P = prep(S.c),
-        box = $("#phr", ui);
-      box.innerHTML = "";
-      const mk = (k, label) => {
-        const b = h(`<button type="button" class="${S.phrase === k ? "cur" : ""}">${label}</button>`);
-        b.onclick = () => {
-          S.phrase = k;
-          stop();
-          fillPhrases();
-          idle();
-        };
-        box.append(b);
-      };
-      mk(-1, S.c.kind === "carol" ? "Whole carol" : "Whole song");
-      S.c.phrases.forEach((b0, k) => {
-        const b1 = S.c.phrases[k + 1] ?? P.total;
-        const all = P.wordsBy[S.part] || P.words,
-          first = all.findIndex((x) => x.s >= b0 - 1e-6);
-        let w = all.filter((x) => x.s >= b0 - 1e-6 && x.s < b1).map((x) => x.w);
-        if (!w.length) return; // in a round, your part rests until its entry: nothing to practise there
-        // if the phrase starts mid-word ("bless-|ings"), label it from the next whole word
-        if (first > 0 && all[first - 1].w.endsWith("-")) {
-          let j = 0;
-          while (j < w.length - 1 && w[j].endsWith("-")) j++;
-          w = w.slice(j + 1).length ? w.slice(j + 1) : w;
-        }
-        let txt = "",
-          n = 0;
-        for (const t of w) {
-          txt += t.endsWith("-") ? t.slice(0, -1) : t + " ";
-          if (!t.endsWith("-") && ++n >= 3) break;
-        }
-        mk(k, `${k + 1}. ${txt.trim().replace(/[,;:.!"“”]+$/, "")}…`);
+      $$(".vbtn", sheet).forEach((b) => {
+        const v = b.dataset.v,
+          l = S.mix[v] === LOUD ? "loud" : S.mix[v] ? "quiet" : "off";
+        b.dataset.l = l;
+        b.setAttribute("aria-label", `${name(v)}: ${l}`);
+        b.title = `${name(v)}: ${l}. Tap for ${l === "loud" ? "quiet" : l === "quiet" ? "off" : "loud"}.`;
       });
+      if (S.gains) for (const v of "SATB") S.gains[v].gain.value = S.mix[v];
+      paintScore();
     }
-    function info() {
-      const ns = prep(S.c).v[S.part].map((n) => n.m),
-        lo = Math.min(...ns),
-        hi = Math.max(...ns),
-        ulo = store.get("lo", null),
-        uhi = store.get("hi", null);
-      let t =
-        (S.part !== S.mine
-          ? `This setting has no ${PARTS[S.mine].name.toLowerCase()} part, so you’re on the ${PARTS[S.part].name.toLowerCase()} line. `
-          : "") +
-        `${PARTS[S.part].name} in this ${S.c.kind === "carol" ? "carol" : "song"} runs ${noteName(lo)} to ${noteName(hi)}.`;
-      if (ulo != null && uhi != null) {
-        if (hi > uhi && lo < ulo) t += " That is wider than the range you measured at both ends.";
-        else if (hi > uhi)
-          t += ` The top is above your comfortable ${noteName(uhi)}; sing those notes lightly.`;
-        else if (lo < ulo) t += ` The bottom is below your comfortable ${noteName(ulo)}.`;
+    function paintScore() {
+      if (!S.els) return;
+      for (const v of vs) {
+        const q = S.mix[v] === QUIET,
+          off = !S.mix[v];
+        const vi = vs.indexOf(v);
+        const gs = [
+          ...S.els[v].filter(Boolean),
+          ...$$(`.abcjs-beam-elem.abcjs-v${vi}, .abcjs-slur.abcjs-v${vi}`, scoreEl),
+        ];
+        gs.forEach((g) => {
+          g.classList.toggle("quiet", q);
+          g.classList.toggle("off", off);
+        });
       }
-      // straight here from the title page, with no part chosen yet: say so, and where to find out
-      if (!myPart())
-        $("#rangeinfo", ui).innerHTML =
-          `You haven’t picked a part yet, so this starts you on bass. Try the four above and keep the one that sits easily, or <a href="#part">find your part</a> in two minutes.`;
-      else $("#rangeinfo", ui).textContent = t;
-      const pd = /^the (Open Hymnal Project|Mutopia Project)$/.test(S.c.source) ? " (public domain)" : "";
+      // your line takes its colour while the roll is out
+      paintMine(S.els, S.roll ? S.part : null);
+      sheet.style.setProperty("--mine", `var(--${S.part})`);
+      $$(".score .cue", sheet).forEach((g) => g.classList.remove("cue"));
+      for (const mark of [S.from, S.to])
+        if (mark) mark[1].ks.forEach((k) => S.els[mark[0]][k] && S.els[mark[0]][k].classList.add("cue"));
+    }
+
+    /* --- the start mark, and the end that makes a loop --- */
+    const touch = window.matchMedia && matchMedia("(hover: none)").matches;
+    const wordAt = (v, n) => {
+      const w = (P.wordsBy[v] || P.words).find((x) => x.s >= n.s - 1e-6 && x.s < n.s + n.d);
+      return w ? `“${w.w.replace(/[-,;:.!?"“”’]+$/, "")}”` : `bar ${c.barStarts.findIndex((b) => b > n.s + 1e-6)}`;
+    };
+    function cue() {
+      $("#cue", sheet).textContent = S.to
+        ? `Looping from ${wordAt(...S.from)} to ${wordAt(...S.to)}. Tap off the music to clear it.`
+        : S.from
+          ? `Play starts at ${wordAt(...S.from)}. ${touch ? "" : "Shift-click a later note to loop to it. "}Tap off the music to start from the top.`
+          : "Tap a note to hear it; Play then starts from there.";
+    }
+    function mark(from, to) {
+      const was = S.playing;
+      stop();
+      S.from = from;
+      S.to = to;
+      cue();
+      paintScore();
+      idle();
+      if (was && from) play();
+    }
+    const noteAt = new Map(); // a note on the score -> [voice, note]
+    scoreEl.addEventListener("click", (e) => {
+      // the nearest note within a fingertip's reach, so a tap needn't land exactly on a notehead
+      let hit = noteAt.get(e.target.closest(".abcjs-note")),
+        best = 18;
+      if (!hit)
+        for (const [g, nv] of noteAt) {
+          const r = ($(".abcjs-notehead", g) || g).getBoundingClientRect(),
+            d = Math.hypot(r.x + r.width / 2 - e.clientX, r.y + r.height / 2 - e.clientY);
+          if (d < best) [best, hit] = [d, nv];
+        }
+      if (!hit) return S.from && mark(null, null);
+      const [, n] = hit;
+      if (e.shiftKey && S.from && n !== S.from[1]) {
+        const [a, b] = n.s < S.from[1].s ? [hit, S.from] : [S.from, hit];
+        return mark(a, b);
+      }
+      if (!S.playing) tone(n.m, audio().currentTime + 0.03, 0.9, master, 0.24);
+      mark(hit, null);
+    });
+    const onKey = (e) => {
+      if (e.key === "Escape" && S.from) mark(null, null);
+    };
+    document.addEventListener("keydown", onKey);
+
+    function info() {
+      const pd = /^the (Open Hymnal Project|Mutopia Project)$/.test(c.source) ? " (public domain)" : "";
       // rounds: phrase marks sit at each voice's entry, so their spacing is the entry distance
-      const entryBars = S.c.kind === "round" ? (S.c.phrases[1] - S.c.phrases[0]) / prep(S.c).barLen : 0;
+      const entryBars = c.kind === "round" ? (c.phrases[1] - c.phrases[0]) / P.barLen : 0;
       const entryText =
         entryBars === 1 ? "one bar" : `${["", "", "two", "three", "four"][entryBars] || entryBars} bars`;
-      $("#songno", sheet).textContent = CAROLS.indexOf(S.c) + 1;
-      $("#songtitle", sheet).textContent = S.c.title;
-      $("#attrib", sheet).textContent = `${S.c.credit} Score from ${S.c.source}${pd}.`;
+      $("#attrib", sheet).textContent = `${c.credit} Score from ${c.source}${pd}.`;
       $("#songnote", sheet).textContent =
-        (S.c.note ? S.c.note + " " : "") +
-        (S.c.kind === "round"
+        (c.note ? c.note + " " : "") +
+        (c.kind === "round"
           ? `In a round everyone sings the same tune, each voice starting ${entryText} after the last, and everyone sings it twice. Tenor and bass sing it an octave lower. The trick is to keep going when the next voice comes in on top of you.`
-          : /course/.test(S.c.source)
-            ? "Your carol book will have a different harmony for the alto, tenor and bass, so check before singing it with others."
+          : /course/.test(c.source)
+            ? c.kind === "carol"
+              ? "Your carol book will have a different harmony for the alto, tenor and bass, so check before singing it with others."
+              : ""
             : "Your carol book may differ in small details.");
-      $("#bpm", ui).textContent = `${Math.round(S.c.tempo * S.rate)} beats a minute`;
-      $("#canhold", ui).checked = store.get(`ok:${S.c.id}:${S.part}`, false);
-      const b = store.get(bestKey(), {});
-      $("#result", ui).textContent = b.alone
-        ? `Best on your own: ${b.alone}%`
-        : b.along
-          ? `Best singing along: ${b.along}%`
-          : "";
+      const bpm = $("#bpm", sheet);
+      bpm.textContent = String(Math.round(c.tempo * S.rate));
+      bpm.title = S.rate === 1 ? "Beats a minute" : "Beats a minute. Tap for the song’s own speed.";
+      bpm.classList.toggle("changed", S.rate !== 1);
     }
     function engrave(force) {
       const w = scoreEl.clientWidth,
         per = w < 520 ? 2 : w < 800 ? 3 : 4;
       if (!force && per === S.perLine) return;
       S.perLine = per;
-      S.els = renderScore(scoreEl, S.c, {
-        perLine: per,
-        helpers: S.helpers === "none" ? null : S.helpers,
-        part: S.part,
-      });
-      paintMine(S.els, S.part);
+      S.els = renderScore(scoreEl, c, { perLine: per, verses: true });
+      noteAt.clear();
+      for (const v of vs)
+        P.v[v].forEach((n) => n.ks.forEach((k) => S.els[v][k] && noteAt.set(S.els[v][k], [v, n])));
       S.nowEls = [];
+      paintScore();
     }
-    function showParts() {
-      // buttons for parts this song doesn't have are greyed out; your line is marked
-      $$("#partseg button", ui).forEach((b) => {
-        const has = partsOf(S.c).includes(b.dataset.v);
-        b.disabled = !has;
-        b.title = has ? "" : `No ${PARTS[b.dataset.v].name.toLowerCase()} part in this setting`;
-        b.classList.toggle("cur", b.dataset.v === S.part);
+    function setPart(p, save = true) {
+      stop();
+      S.part = p;
+      if (save) {
+        store.set("part", p);
+        applyPart();
+      }
+      $$("#partseg button", sheet).forEach((b) => {
+        b.classList.toggle("cur", b.dataset.v === p);
+        b.setAttribute("aria-pressed", String(b.dataset.v === p));
       });
-    }
-    function loadCarol() {
-      stop();
-      S.phrase = -1;
-      store.set("carol", S.c.id);
-      S.part = singPart(S.c, S.mine);
-      showParts();
-      setMix();
-      fillPhrases();
-      info();
-      engrave(true);
-      idle();
-    }
-    function setPart(p) {
-      stop();
-      S.mine = p;
-      S.part = singPart(S.c, p);
-      store.set("part", p);
-      applyPart();
-      showParts();
-      if (S.preset) setMix();
-      else setMix();
-      fillCarols();
-      fillPhrases();
-      info();
-      engrave(true);
+      $("#result", sheet).textContent = "";
+      paintScore();
       idle();
     }
 
     /* --- piano roll --- */
+    // It follows the music as it plays; drag it, swipe it sideways or use the arrow keys to look along it.
+    // A look during a run holds for a moment, then the roll catches up with the music.
+    const roll = { pan: null, until: 0, beat: 0, span: 1, left: 0 };
     function draw(beat) {
+      roll.beat = beat;
+      if (!S.roll) return;
       const dpr = window.devicePixelRatio || 1,
         W = cv.clientWidth,
         H = cv.clientHeight;
@@ -5096,16 +5771,18 @@
       }
       g2.setTransform(dpr, 0, 0, dpr, 0, 0);
       g2.clearRect(0, 0, W, H);
-      const P = prep(S.c),
-        [b0, b1] = range(),
-        spb = 60 / (S.c.tempo * S.rate),
+      const [b0, b1] = range(),
+        spb = 60 / (c.tempo * S.rate),
         ns = P.v[S.part];
       const all = ns.map((n) => n.m),
         lo = Math.min(...all) - 2.5,
         hi = Math.max(...all) + 2.5;
       // about 11 seconds of music on a wide page, fewer on a phone so words and note names have room
       const span = Math.min(b1 - b0, clamp(W / 90, 5, 11) / spb),
-        left = clamp(beat - span * 0.3, b0, Math.max(b0, b1 - span));
+        looking = roll.pan !== null && (!S.playing || performance.now() < roll.until),
+        left = clamp(looking ? roll.pan : beat - span * 0.3, b0, Math.max(b0, b1 - span));
+      roll.span = span;
+      roll.left = left;
       const x = (b) => ((b - left) / span) * W,
         y = (m) => 14 + ((hi - m) / (hi - lo)) * (H - 44);
       const ink = css("--ink"),
@@ -5116,8 +5793,8 @@
         line = css("--line");
       g2.strokeStyle = line;
       g2.lineWidth = 1;
-      for (let k = 0; k < S.c.barStarts.length; k++) {
-        const bx = x(S.c.barStarts[k]);
+      for (let k = 0; k < c.barStarts.length; k++) {
+        const bx = x(c.barStarts[k]);
         if (bx < 0 || bx > W) continue;
         g2.beginPath();
         g2.moveTo(bx, 0);
@@ -5144,7 +5821,7 @@
         g2.globalAlpha = 1;
         if (show) {
           g2.fillStyle = muted;
-          g2.fillText(noteNameIn(n.m, S.c.key), nx, y(n.m) - nh / 2 - 7);
+          g2.fillText(noteNameIn(n.m, c.key), nx, y(n.m) - nh / 2 - 7);
         }
       }
       g2.fillStyle = muted;
@@ -5169,13 +5846,100 @@
       g2.lineTo(x(beat), H);
       g2.stroke();
     }
+    function panRoll(beats) {
+      const [b0, b1] = range();
+      roll.pan = clamp(roll.left + beats, b0, Math.max(b0, b1 - roll.span));
+      roll.until = performance.now() + 2500;
+      if (!S.playing) draw(roll.beat);
+    }
+    cv.tabIndex = 0;
+    cv.setAttribute("aria-label", "Piano roll of your line: arrow keys look along it");
+    cv.addEventListener(
+      "wheel",
+      (e) => {
+        // a sideways swipe, or shift and the wheel; plain up and down still scrolls the page
+        const d = e.shiftKey ? e.deltaY || e.deltaX : Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : 0;
+        if (!d) return;
+        e.preventDefault();
+        panRoll((d / cv.clientWidth) * roll.span);
+      },
+      { passive: false },
+    );
+    cv.addEventListener("pointerdown", (e) => {
+      if (e.button) return;
+      let lastX = e.clientX;
+      cv.setPointerCapture(e.pointerId);
+      cv.classList.add("dragging");
+      const move = (m) => {
+        panRoll(((lastX - m.clientX) / cv.clientWidth) * roll.span);
+        lastX = m.clientX;
+      };
+      const up = () => {
+        cv.classList.remove("dragging");
+        cv.removeEventListener("pointermove", move);
+        cv.removeEventListener("pointerup", up);
+        cv.removeEventListener("pointercancel", up);
+      };
+      cv.addEventListener("pointermove", move);
+      cv.addEventListener("pointerup", up);
+      cv.addEventListener("pointercancel", up);
+    });
+    cv.addEventListener("keydown", (e) => {
+      const k = { ArrowLeft: -0.25, ArrowRight: 0.25, Home: -1e6, End: 1e6 }[e.key];
+      if (k === undefined) return;
+      e.preventDefault();
+      panRoll(k * roll.span);
+    });
     function idle() {
+      roll.pan = null;
       S.stats = null;
       S.trace = [];
       draw(range()[0]);
     }
 
+    /* --- the mic: out comes the roll, with a choice of line to sing against --- */
+    function micBtn() {
+      const b = $("#micbtn", sheet);
+      b.disabled = mic.state === "blocked";
+      b.title =
+        mic.state === "blocked"
+          ? "This page can’t use a microphone where it’s open now"
+          : S.roll
+            ? "Put the piano roll away"
+            : "Sing with the mic: a strip above the score draws your voice against your line";
+      b.setAttribute("aria-pressed", String(S.roll));
+      b.classList.toggle("on", S.roll);
+    }
+    function showRoll(on) {
+      S.roll = on && mic.state === "on";
+      $("#rollbox", sheet).hidden = !S.roll;
+      micBtn();
+      paintScore();
+      if (!S.playing) draw(S.stats ? range()[1] : range()[0]);
+    }
+    $("#micbtn", sheet).onclick = async () => {
+      if (S.roll) return showRoll(false);
+      if (mic.state !== "on" && !(await mic.start())) return micBtn();
+      showRoll(true);
+    };
+    const onMic = () => (mic.state === "on" ? showRoll(true) : micBtn());
+    window.addEventListener("micchange", onMic);
+
     /* --- transport --- */
+    function setPlaying(on) {
+      $("#play span", sheet).textContent = on ? "Stop" : "Play";
+      $("#play path", sheet).setAttribute("d", on ? "M2.5 2.5h7v7h-7z" : "M3 1.5v9l7.5-4.5z");
+      $("#play", sheet).classList.toggle("on", on);
+      floatStop();
+    }
+    // the floating Stop shows only while playing and the toolbar's own Play is off the screen
+    let barSeen = true;
+    const floatStop = () => $("#floatstop", sheet).classList.toggle("show", S.playing && !barSeen);
+    const barWatch = new IntersectionObserver(([e]) => {
+      barSeen = e.isIntersecting;
+      floatStop();
+    });
+    barWatch.observe($(".listen", sheet));
     function clearNow() {
       S.nowEls.forEach((g) => g.classList.remove("now"));
       S.nowEls = [];
@@ -5186,48 +5950,64 @@
       cancelAnimationFrame(S.raf);
       hush();
       clearNow();
-      $("#play", ui).textContent = "Play";
+      setPlaying(false);
     }
-    function play() {
+    // The page follows the music as it plays, until you scroll it yourself; Play starts following again.
+    function play(again) {
       stop();
+      if (!again) S.follow = true;
       if (!S.gains) S.gains = voiceGains();
       for (const v of "SATB") S.gains[v].gain.value = S.mix[v];
-      const [b0, b1] = range(),
-        P = prep(S.c);
-      S.clock = startPlay(S.c, { b0, b1, rate: S.rate, gains: S.gains, countIn: true, mine: S.part });
+      const [b0, b1] = range();
+      // from the top it starts straight in; partway through, or singing to the mic, a count-in finds the beat
+      const countIn = b0 > 0 || S.roll;
+      S.clock = startPlay(c, {
+        b0,
+        b1,
+        rate: S.rate,
+        gains: S.gains,
+        countIn,
+        mine: S.roll ? S.part : null,
+      });
       S.playing = true;
       S.stats = new Map();
       S.trace = [];
-      $("#play", ui).textContent = "Stop";
-      $("#result", ui).textContent = "";
+      roll.pan = null;
+      setPlaying(true);
+      $("#result", sheet).textContent = "";
       const ns = P.v[S.part];
       const spb = S.clock.spb,
         heardLag = outDelay() / spb, // in beats: the score and roll follow what you hear, not the schedule
         micLagBeats = micLag() / spb, // in beats: grading follows what the mic is answering
         tol = pitchTol("move");
+      // the score scrolls with your line while the roll is out, or else with the highest voice you can hear
+      const lead = S.roll ? S.part : [...vs].find((v) => S.mix[v]) || vs[0];
       let lastLine = null;
       const frame = () => {
         if (!S.playing) return;
         const scheduled = S.clock.beat(),
           beat = scheduled - heardLag,
           tb = scheduled - micLagBeats;
-        if ((mic.state === "on" ? tb : beat) >= b1 + 0.05) {
-          finishPass(b0, b1);
-          if (S.loop) {
-            play();
-          } else {
-            S.playing = false;
-            hush();
-            clearNow();
-            $("#play", ui).textContent = "Play";
-            draw(b1);
+        if ((S.roll ? tb : beat) >= b1 + 0.05) {
+          finishPass();
+          if (S.to) return play(true);
+          S.playing = false;
+          hush();
+          clearNow();
+          setPlaying(false);
+          roll.pan = null;
+          draw(b1);
+          // a run from a mark goes back to the top when it's done
+          if (S.from) {
+            S.from = null;
+            cue();
+            paintScore();
           }
           return;
         }
-        // score highlight
         clearNow();
         if (beat >= b0)
-          for (const v of "SATB") {
+          for (const v of vs) {
             const n = P.v[v].find((q) => beat >= q.s && beat < q.s + q.d);
             if (n)
               for (const k of n.ks) {
@@ -5235,7 +6015,7 @@
                 if (g) {
                   g.classList.add("now");
                   S.nowEls.push(g);
-                  if (S.follow && v === S.part && g !== lastLine) {
+                  if (v === lead && g !== lastLine && S.follow) {
                     lastLine = g;
                     const r = g.getBoundingClientRect();
                     if (r.top < 120 || r.bottom > innerHeight - 60)
@@ -5244,10 +6024,9 @@
                 }
               }
           }
-        // grading
-        const r = mic.read(),
-          n = ns.find((q) => tb >= q.s && tb < q.s + q.d && q.s >= b0 - 1e-6);
-        if (mic.state === "on") {
+        if (S.roll) {
+          const r = mic.read(),
+            n = ns.find((q) => tb >= q.s && tb < q.s + q.d && q.s >= b0 - 1e-6);
           if (n && (tb - n.s) * spb > 0.12) {
             let st = S.stats.get(n);
             if (!st) S.stats.set(n, (st = { ok: 0, n: 0 }));
@@ -5264,79 +6043,154 @@
       };
       S.raf = requestAnimationFrame(frame);
     }
-    function finishPass(b0, b1) {
-      if (mic.state !== "on") return;
+    // with the mic: how many notes were in tune, and a whole song held on your own counts towards the course
+    function finishPass() {
+      if (!S.roll) return;
       const graded = [...S.stats.values()].filter((s) => s.n >= 3);
       if (!graded.length) return;
       const okN = graded.filter((s) => s.ok / s.n >= 0.5).length,
-        pct = Math.round((okN / graded.length) * 100);
-      const alone = S.mix[S.part] === 0,
-        whole = S.phrase < 0;
-      let msg = `${okN} of ${graded.length} notes in tune (${pct}%)${alone ? ", on your own" : ""}.`;
-      if (whole && (alone || S.mix[S.part] === 1)) {
+        pct = Math.round((okN / graded.length) * 100),
+        alone = S.mix[S.part] === 0;
+      $("#result", sheet).textContent = `${okN} of ${graded.length} notes in tune${alone ? ", on your own" : ""}.`;
+      if (!S.from && !S.to) {
         const b = store.get(bestKey(), {}),
           k = alone ? "alone" : "along";
         if (!(b[k] >= pct)) {
           b[k] = pct;
           store.set(bestKey(), b);
-          msg += " New best.";
-          fillCarols();
         }
       }
-      $("#result", ui).textContent = msg;
     }
 
     /* --- wiring --- */
-    sel.onchange = () => {
-      S.c = CAROLS.find((c) => c.id === sel.value);
-      loadCarol();
-    };
-    $$("#partseg button", ui).forEach((b) => (b.onclick = () => setPart(b.dataset.v)));
-    $$("#presetseg button", ui).forEach(
+    $$(".vbtn", sheet).forEach(
       (b) =>
         (b.onclick = () => {
-          S.preset = b.dataset.p;
-          store.set("preset", S.preset);
+          const v = b.dataset.v;
+          S.mix[v] = S.mix[v] === LOUD ? QUIET : S.mix[v] === QUIET ? 0 : LOUD;
           setMix();
         }),
     );
-    const rate = $("#rate", ui);
-    rate.value = S.rate;
-    rate.oninput = () => {
-      S.rate = +rate.value;
-      store.set("rate", S.rate);
+    $$("#partseg button", sheet).forEach((b) => (b.onclick = () => setPart(b.dataset.v)));
+    const changeRate = (r) => {
+      S.rate = Math.round(clamp(r, 0.5, 1.3) * 20) / 20;
       stop();
       info();
       idle();
     };
-    $("#loop", ui).onchange = (e) => (S.loop = e.target.checked);
-    $("#follow", ui).onchange = (e) => (S.follow = e.target.checked);
-    const hs = $("#helpers", ui);
-    hs.value = S.helpers;
-    hs.onchange = () => {
-      S.helpers = hs.value;
-      store.set("helpersT", S.helpers);
+    $$(".tempo [data-d]", sheet).forEach((b) => (b.onclick = () => changeRate(S.rate + 0.05 * b.dataset.d)));
+    $("#bpm", sheet).onclick = () => changeRate(1);
+    $("#play", sheet).onclick = () => (S.playing ? stop() : play());
+    $("#floatstop", sheet).onclick = (e) => {
       stop();
-      engrave(true);
-      idle();
+      e.currentTarget.blur(); // so the space bar plays again, rather than pressing a hidden button
     };
-    $("#play", ui).onclick = () => (S.playing ? stop() : play());
-    $("#mynote", ui).onclick = () => {
-      stop();
-      const [b0] = range(),
-        f = prep(S.c).v[S.part].find((n) => n.s >= b0 - 1e-6);
-      const t = audio().currentTime + 0.05;
-      const tn = f.m - ((((f.m - (KEYPC[S.c.key] ?? 0)) % 12) + 12) % 12),
-        th = isMinor(S.c.key) ? 3 : 4;
-      [0, th, 7].forEach((x, j) => tone(tn + x, t + j * 0.3, 0.3, master, 0.17));
-      chord([tn, tn + th, tn + 7], t + 0.95, 1.1, 0.12);
-      tone(f.m, t + 2.2, 1.8, master, 0.24);
-      $("#result", ui).textContent = `Home is ${prettyKey(S.c.key)}. Your first note: ${noteName(f.m)}`;
+    // a scroll of your own stops the page following; the space bar plays and stops
+    const letGo = () => S.playing && (S.follow = false);
+    const songKey = (e) => {
+      if (e.target.closest && e.target.closest("input, textarea, select, button, a, [contenteditable]")) return;
+      if (e.code === "Space" && !e.metaKey && !e.ctrlKey && !e.altKey && !$(".coach")) {
+        e.preventDefault();
+        S.playing ? stop() : play();
+      } else if (["ArrowUp", "ArrowDown", "PageUp", "PageDown", "Home", "End"].includes(e.key)) letGo();
     };
-    $("#canhold", ui).onchange = (e) => {
-      store.set(`ok:${S.c.id}:${S.part}`, e.target.checked);
-      fillCarols();
+    window.addEventListener("wheel", letGo, { passive: true });
+    window.addEventListener("touchmove", letGo, { passive: true });
+    document.addEventListener("keydown", songKey);
+    cleanup.push(() => {
+      barWatch.disconnect();
+      window.removeEventListener("wheel", letGo);
+      window.removeEventListener("touchmove", letGo);
+      document.removeEventListener("keydown", songKey);
+    });
+
+    /* --- the ? : dim the page, number each control, and say in a card what each one does --- */
+    const HELP = () => [
+      [
+        $("#play", sheet),
+        "Play",
+        `Plays the song from the top, or from the note you tapped${touch ? "" : " (or press the space bar)"}. The page follows the music until you scroll it yourself, and a Stop button stays at the bottom of the screen.`,
+      ],
+      [
+        $(".tempo", sheet),
+        "Speed",
+        "− and + slow the song down or speed it up. Tap the number to go back to the song’s own speed.",
+      ],
+      [
+        $(".voices", sheet),
+        "Voices",
+        "A button for each part. Tap it to go from <b>loud</b> (filled) to <b>quiet</b> (outlined) to <b>off</b> (crossed out), and round again. The music fades to match. Turn the others down to learn your line, then turn yours off and sing it against them.",
+      ],
+      [
+        $("#micbtn", sheet),
+        "Mic",
+        "Shows your voice as a line above the music, against the notes of the part you pick. Wear headphones, or it hears the piano instead of you.",
+      ],
+      [
+        $(".abcjs-note .abcjs-notehead", scoreEl) || $(".abcjs-note", scoreEl),
+        "The music",
+        `Tap any note to hear it: that’s how to find your starting note. Play then starts from there.${touch ? "" : " Shift-click a later note to play the stretch between over and over."} Tap off the music to start from the top again.`,
+      ],
+      [$(".daynight", sheet), "Day or night", "A light page or a dark one."],
+    ];
+    let coach = null;
+    function help(open) {
+      if (coach) {
+        coach.remove();
+        coach = null;
+      }
+      helpBtn.setAttribute("aria-expanded", String(open));
+      if (!open) return;
+      const items = HELP().filter(([el]) => el && el.getClientRects().length);
+      const W = document.documentElement.clientWidth,
+        H = document.documentElement.scrollHeight;
+      const box = (el, pad) => {
+        const r = el.getBoundingClientRect();
+        return { x: r.left + scrollX - pad, y: r.top + scrollY - pad, w: r.width + 2 * pad, h: r.height + 2 * pad };
+      };
+      const rs = items.map(([el]) => box(el, el.closest("#score") ? 9 : 5));
+      const hole = (r, cls, fill) =>
+        `<rect class="${cls}" x="${r.x}" y="${r.y}" width="${r.w}" height="${r.h}" rx="${Math.min(r.h / 2, 14)}"${fill ? ` fill="${fill}"` : ""}/>`;
+      coach = h(`<div class="coach" style="width:${W}px;height:${H}px">
+        <svg width="${W}" height="${H}" aria-hidden="true">
+          <defs><mask id="coachmask"><rect width="${W}" height="${H}" fill="white"/>${rs.map((r) => hole(r, "", "black")).join("")}</mask></defs>
+          <rect class="scrim" width="${W}" height="${H}" mask="url(#coachmask)"/>
+          ${rs.map((r) => hole(r, "ring")).join("")}
+        </svg>
+        ${rs.map((r, k) => `<span class="coachno" aria-hidden="true" style="left:${Math.max(2, r.x - 11)}px;top:${Math.max(2, r.y - 11)}px">${k + 1}</span>`).join("")}
+        <div class="coachcard" role="dialog" aria-label="What’s on this page">
+          <h2>What’s on this page</h2>
+          <ol>${items.map(([, t, d], k) => `<li><span class="coachno">${k + 1}</span><span><b>${t}.</b> ${d}</span></li>`).join("")}</ol>
+          <div class="done"><button class="pill" type="button">Got it</button></div>
+        </div>
+      </div>`);
+      coach.onclick = (e) => {
+        if (!e.target.closest(".coachcard") || e.target.closest(".done button")) help(false);
+      };
+      document.body.append(coach);
+      $(".done button", coach).focus({ preventScroll: true });
+    }
+    // the score re-engraves on a resize, so draw the numbers again once it has settled
+    let helpT = 0;
+    const helpResize = () => {
+      if (!coach) return;
+      clearTimeout(helpT);
+      helpT = setTimeout(() => coach && help(true), 150);
     };
+    const helpKey = (e) => {
+      if (e.key === "Escape" && coach) {
+        help(false);
+        helpBtn.focus();
+      }
+    };
+    window.addEventListener("resize", helpResize);
+    document.addEventListener("keydown", helpKey);
+    cleanup.push(() => {
+      help(false);
+      window.removeEventListener("resize", helpResize);
+      document.removeEventListener("keydown", helpKey);
+    });
+
     const ro = new ResizeObserver(() => {
       engrave(false);
       if (!S.playing) draw(S.stats ? range()[1] : range()[0]);
@@ -5350,14 +6204,15 @@
       stop();
       ro.disconnect();
       window.removeEventListener("themechange", repaint);
+      window.removeEventListener("micchange", onMic);
+      document.removeEventListener("keydown", onKey);
     });
-    fillCarols();
-    showParts();
-    setMix();
-    fillPhrases();
     info();
+    cue();
     engrave(true);
-    idle();
+    setMix();
+    setPart(S.part, false);
+    showRoll(false);
     if (document.fonts && document.fonts.ready)
       document.fonts.ready.then(() => {
         if (S.playing) return;
@@ -5464,7 +6319,7 @@
         .join("");
       // with a part chosen, the two ways on: straight to a carol, or the basics
       $("#then", ui).innerHTML = cur
-        ? `<span class="small muted">You’re singing ${PARTS[cur].name.toLowerCase()}. Next:</span><a class="btn primary" href="#carols">Sing a carol</a><a class="btn" href="#lock">Learn the basics</a>`
+        ? `<span class="small muted">You’re singing ${PARTS[cur].name.toLowerCase()}. Next:</span><a class="btn primary" href="#home">Sing a carol</a><a class="btn" href="#lock">Learn the basics</a>`
         : "";
       $$("#pick button", ui).forEach(
         (b) =>
@@ -5560,8 +6415,8 @@
     ],
     [
       "carols",
-      "Carol trainer",
-      `${CAROLS.filter((c) => c.kind === "carol").length} carols, plus folk songs and rounds. Learn your line, then hold it with your own part switched off.`,
+      "The carol book",
+      `${CAROLS.filter((c) => c.kind === "carol").length} carols, plus folk songs and rounds. Open one, turn the other voices down to learn your line, then hold it with your own switched off.`,
     ],
   ];
   // the contents fall in three parts, the same three ways in that the title page offers
@@ -5572,7 +6427,8 @@
     read: ["read", "read-home", "read-rhythm", "read-names"],
     sight: ["sight1", "sight2", "sight3", "sight4"],
   };
-  function homeView(view) {
+  // the course's own title page, behind "Learn to sing a part"
+  function courseView(view) {
     view.innerHTML = "";
     const p = myPart();
     const passed = (id) => store.get("d:" + id, 0) >= 0.75;
@@ -5603,7 +6459,7 @@
     const nCarols = CAROLS.filter((c) => c.kind === "carol").length;
     const ways = [
       {
-        href: "#carols",
+        href: "#home",
         emblem: "carols",
         over: "Sing tonight",
         title: "Go straight to the carols",
@@ -5695,15 +6551,78 @@
     );
   }
 
+  /* ================= the carol book: the front page ================= */
+  // The best-known carols first, the rest a tap away. A song's number is its place in this order.
+  const FIRST = [
+    "silent-night",
+    "o-come-all-ye-faithful",
+    "hark-the-herald",
+    "joy-to-the-world",
+    "away-in-a-manger",
+    "the-first-noel",
+    "o-come-emmanuel",
+    "bleak-midwinter",
+    "o-holy-night",
+    "holly-and-ivy",
+    "good-king-wenceslas",
+    "god-rest-ye",
+    "deck-the-hall",
+    "we-wish-you",
+  ];
+  const BOOK = [
+    ...FIRST.map((id) => CAROLS.find((c) => c.id === id)).filter(Boolean),
+    ...["carol", "folk", "round"].flatMap((k) =>
+      CAROLS.filter((c) => (c.kind || "carol") === k && !FIRST.includes(c.id)),
+    ),
+  ];
+  function bookView(view) {
+    view.innerHTML = "";
+    const item = (c) =>
+      `<li><a href="#song/${c.id}"><span class="no">${BOOK.indexOf(c) + 1}</span><span class="t">${c.title}</span></a></li>`;
+    const list = (cs, label) => `<ol class="songlist" aria-label="${label}">${cs.map(item).join("")}</ol>`;
+    const rest = BOOK.slice(FIRST.length),
+      kinds = [
+        ["carol", "More carols", "carols"],
+        ["folk", "Folk songs", "folk songs"],
+        ["round", "Rounds", "rounds"],
+      ].map(([k, head, word]) => [rest.filter((c) => (c.kind || "carol") === k), head, word]);
+    const count = kinds
+      .filter(([cs]) => cs.length)
+      .map(([cs, , word]) => `${cs.length} ${cs.length === 1 ? word.replace(/s$/, "") : word}`)
+      .join(", ");
+    const open = store.get("book:more", false);
+    view.append(
+      h(`<header class="bookhead">${BOOKMARK}<h1 class="booktitle">Christmas Carols</h1><p class="subtitle">in four parts</p></header>`),
+      h(list(BOOK.slice(0, FIRST.length), "Carols")),
+    );
+    const more = h(`<details class="more"${open ? " open" : ""}>
+      <summary><span>More songs: ${count}</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+      ${kinds
+        .filter(([cs]) => cs.length)
+        .map(([cs, head]) => `<h2 class="sect">${head}</h2>${list(cs, head)}`)
+        .join("")}
+    </details>`);
+    more.ontoggle = () => store.set("book:more", more.open);
+    view.append(
+      more,
+      h(MOTIF),
+      h(`<footer class="about">
+        <div><h2>What this is</h2><p>A carol book of ${CAROLS.length} songs, set out the way a hymnal prints them: the tune with alto, tenor and bass parts beneath, and the words under the notes. Most are Christmas carols, with a few folk songs and rounds to sing the rest of the year.</p></div>
+        <div><h2>Learning to sing a part</h2><p>If you can hold a tune and want to sing harmony, a short course takes you from finding your part to reading it off the page. Fifteen minutes a day is enough. <a href="#learn">Start the course →</a></p></div>
+      </footer>`),
+      h(`<p class="bookend"><span class="fleuron" aria-hidden="true">❧</span><b>The Open Choirbook.</b> No account and nothing to install; your progress is saved in this browser only. Settings from the Open Hymnal Project, the Mutopia Project, Benjamin Bloomfield’s <i>A Collection of Christmas Carols</i> and traditional sources; rounds transcribed for this book. Set in IM Fell English and EB Garamond.</p>`),
+    );
+  }
+
   /* ================= router ================= */
   const ROUTES = {
-    home: homeView,
+    home: bookView,
+    learn: courseView,
     part: partView,
     lock: lockView,
     chords: chordsView,
     read: readView,
     sight: sightView,
-    carols: carolsView,
   };
   function go() {
     hush();
@@ -5713,20 +6632,32 @@
       } catch (e) {}
     });
     cleanup = [];
-    const name = (location.hash || "#home").slice(1),
-      fn = ROUTES[name] || homeView;
+    const name = (location.hash || "#home").slice(1);
+    // the old carol trainer's address now opens the book
+    if (name === "carols") return location.replace("#home");
+    const song = /^song\/([^/]+)(\/practise)?$/.exec(name),
+      c = song && BOOK.find((x) => x.id === song[1]),
+      fn = c ? null : ROUTES[name] || bookView;
+    // the book keeps a bare running head; the course brings its contents, part and mic
+    const book = !!c || fn === bookView;
+    document.body.dataset.mode = book ? "book" : "course";
+    document.body.toggleAttribute("data-song", !!c); // a song's sheet carries its own way back and day or night
     const idx = STEPS.findIndex(([id]) => ROUTES[id] === fn);
     $("#nav").innerHTML =
-      `<a href="#home" class="${fn === homeView ? "cur" : ""}"><span class="no">❦</span><span class="t">Title page</span></a>` +
+      `<a href="#learn" class="${fn === courseView ? "cur" : ""}"><span class="no">❦</span><span class="t">Title page</span></a>` +
       STEPS.map(
         ([id, t], k) =>
           (GROUP[id] ? `<div class="grp" aria-hidden="true">${GROUP[id]}</div>` : "") +
-          `<a href="#${id}" class="${k === idx ? "cur" : ""}"><span class="no">${k + 1}</span><span class="t">${t}</span>${emblem(id)}</a>`,
+          `<a href="#${id === "carols" ? "home" : id}" class="${k === idx ? "cur" : ""}"><span class="no">${k + 1}</span><span class="t">${t}</span>${emblem(id)}</a>`,
       ).join("");
     $("#contents").open = false;
     $("#here").innerHTML = idx >= 0 ? `<span class="no">${idx + 1}</span>${STEPS[idx][1]}` : "";
+    // the book is The Open Choirbook; the course inside it keeps its own name
+    document.title = c ? `${c.title} · The Open Choirbook` : book ? "The Open Choirbook" : "Hold Your Line";
     const view = $("#view");
-    fn(view);
+    if (song && song[2]) history.replaceState(null, "", `#song/${song[1]}`); // the old practise address
+    if (c) songView(view, c);
+    else fn(view);
     if (idx >= 0) view.append(pageTurns(idx));
     window.scrollTo(0, 0);
   }
@@ -5742,14 +6673,22 @@
       shown = chosen || systemTheme();
     if (chosen) document.documentElement.dataset.theme = chosen;
     else delete document.documentElement.dataset.theme;
-    $("#theme").setAttribute("aria-checked", String(shown === "dark"));
+    $$(".daynight").forEach((b) => b.setAttribute("aria-checked", String(shown === "dark")));
     window.dispatchEvent(new Event("themechange")); // canvases repaint in the new colours
   }
-  $("#theme").onclick = () => {
+  // a copy of the running head's switch, for a page that sets its own
+  function themeSwitch() {
+    const b = $("#theme").cloneNode(true);
+    b.removeAttribute("id");
+    b.onclick = toggleTheme;
+    return b;
+  }
+  $("#theme").onclick = toggleTheme;
+  function toggleTheme() {
     const next = (store.get("theme", null) || systemTheme()) === "dark" ? "light" : "dark";
     store.set("theme", next === systemTheme() ? null : next);
     applyTheme();
-  };
+  }
   // the contents menu closes on a click elsewhere or Escape
   document.addEventListener("click", (e) => {
     const menu = $("#contents");
